@@ -1,0 +1,392 @@
+{
+ "titre": "Le Heattech à 14,90 €",
+ "meta": "Cours · Sous-vêtements · 25 min",
+ "chapo": "Ce que vaut le sous-vêtement d'Uniqlo : les trois niveaux, la vraie explication de la chaleur, ses limites, la comparaison avec le mérinos, et les prix relevés le 8 décembre 2026.",
+ "img": "img/",
+ "photo_une": {
+  "src": "ultra-vue-01.jpg",
+  "cap": "Un haut Heattech Ultra Chaud noir, à plat : le tricot est épais et la face intérieure est brossée. Photo : Uniqlo France (photo produit officielle)"
+ },
+ "credits_titre": "Sources, liens et détail des relevés : <a href='https://github.com/damienrsl/cours-heattech-court/blob/main/recherche.md'>recherche.md</a>. Prix Uniqlo lus le 08/12/2026 dans l'API de uniqlo.com/fr ; une étoile signale un relevé indirect. Tous les cours : <a href='https://damienrsl.github.io/cours-vetement/'>le hub</a>. Photos :",
+ "credits": [
+  "Haut Heattech Ultra Chaud, classique et cachemire mélangé, Uniqlo France (photos produit officielles)",
+  "Small Uniqlo store in Tokyo Station November 2023, Nick-D, CC BY-SA 4.0",
+  "Merino Sheep (50983026983), Bernard Spragg. NZ, domaine public"
+ ],
+ "chapitres": [
+  {
+   "titre": "Réponse",
+   "accroche": "Le Heattech est une couche de base fine et correcte pour 14,90 € ; l'effet « il crée sa propre chaleur » existe, mais il est petit et il dure peu.",
+   "chiffre": {
+    "v": "14,90 €",
+    "t": "le haut Heattech manches longues d'Uniqlo France, lu le 08/12/2026 (Ultra Chaud : 29,90 €)."
+   },
+   "paras": [
+    "Le Heattech est un sous-vêtement très fin, en maille extensible, fait de plusieurs fibres : polyester, acrylique, viscose et élasthanne. Il se porte contre la peau, sous un pull. Sa promesse de marque : de la chaleur sans épaisseur.",
+    "La partie vraie : la viscose absorbe l'humidité de l'air et du corps, et cette absorption dégage un peu de chaleur. La partie à nuancer : cette chaleur est faible, elle dure peu et personne n'a publié de test indépendant du Heattech lui-même. Une bonne part de la sensation de chaud vient sans doute de la fine couche d'air que le tricot garde contre la peau.",
+    "Sa limite principale : c'est un vêtement synthétique. À l'effort, un tissu synthétique retient plus les odeurs qu'un coton, d'après une étude de 2014. Pour marcher en ville, il fait le travail ; pour un sport intense, c'est autre chose."
+   ],
+   "note": "Le « sans doute » est un avis, pas un fait mesuré : aucune étude lue ne sépare l'effet de l'humidité de l'effet d'isolation sur un Heattech. Uniqlo ne publie pas de valeur d'isolation absolue de ses hauts.",
+   "tableau": {
+    "cols": [
+     "Question",
+     "Réponse courte"
+    ],
+    "rows": [
+     [
+      "Il chauffe tout seul ?",
+      "Un peu, et peu de temps"
+     ],
+     [
+      "Il isole ?",
+      "Oui, par sa maille fine et l'air gardé"
+     ],
+     [
+      "Il vaut son prix ?",
+      "Pour 14,90 €, oui comme couche de base"
+     ],
+     [
+      "Le point faible ?",
+      "Sueur et odeurs à l'effort"
+     ]
+    ]
+   },
+   "citation": "Une couche fine et bon marché, pas un radiateur.",
+   "quiz": [
+    {
+     "q": "Que sait-on du Heattech, d'après les sources lues ?",
+     "options": [
+      "Il est 100 % laine",
+      "Aucun test indépendant ne le mesure",
+      "Une étude prouve qu'il chauffe 2 fois plus"
+     ],
+     "bonne": 1,
+     "ok": "Oui : l'effet est physique, mais le Heattech lui-même n'a pas été testé de façon indépendante dans ce qu'on a lu.",
+     "ko": "Non. Aucune étude indépendante lue ne teste le Heattech ; il est fait de polyester, acrylique, viscose et élasthanne."
+    }
+   ]
+  },
+  {
+   "titre": "Niveaux",
+   "accroche": "Trois niveaux : Heattech à 14,90 €, Extra Chaud à 24,90 €, Ultra Chaud à 29,90 €, chacun plus épais que le précédent.",
+   "chiffre": {
+    "v": "2,25",
+    "t": "le coefficient d'Uniqlo pour l'Ultra Chaud par rapport au Heattech de base, calculé d'après la valeur d'isolation (CLO)."
+   },
+   "paras": [
+    "Le Heattech de base est le plus fin : sous un pull, il ajoute une couche de chaleur. Pour un homme, le haut manches longues coûte 14,90 € sur uniqlo.com/fr le 8 décembre. Sa composition lue le 30/11 : 40 % polyester recyclé, 32 % acrylique, 21 % viscose, 7 % élasthanne.",
+    "L'Extra Chaud est plus épais, avec une face intérieure brossée. Chez les hommes, la version vendue sous ce nom en France est en cachemire mélangé, à 24,90 € : 57 % acrylique, 28 % viscose, 9 % cachemire, 6 % élasthanne. Il existe aussi un Extra Chaud en coton mélangé à 14,90 €, mais la fiche lue est classée enfant.",
+    "L'Ultra Chaud est le plus épais : 29,90 €, 33 % polyester recyclé, 32 % acrylique, 21 % viscose, 14 % élasthanne. Uniqlo annonce « 1,5 fois » plus chaud pour l'Extra et « 2,25 fois » pour l'Ultra par rapport au classique.",
+    "Ces multiplicateurs sont des chiffres de marque, calculés d'après le CLO : ils mesurent l'isolation, pas la chaleur que tu ressens. À retenir pour la vidéo : trois prix, trois épaisseurs, et un petit prix d'entrée qui permet d'essayer."
+   ],
+   "note": "Piège de chiffre : « plus d'un milliard de pièces en 2023 » est faux. Un milliard est le cumul annoncé en 2017 ; environ 1,5 milliard est le chiffre de la presse en 2023. Autre piège : la viscose est une fibre artificielle (cellulose régénérée), pas synthétique.",
+   "tableau": {
+    "cols": [
+     "Niveau",
+     "Prix FR 08/12 · matière"
+    ],
+    "rows": [
+     [
+      "Heattech",
+      "14,90 € · polyester, acrylique, viscose"
+     ],
+     [
+      "Extra Chaud (homme)",
+      "24,90 € · cachemire mélangé"
+     ],
+     [
+      "Ultra Chaud",
+      "29,90 € · le plus épais"
+     ]
+    ]
+   },
+   "photo": {
+    "src": "classique-09-noir.jpg",
+    "cap": "Le haut Heattech manches longues noir porté seul : col rond, maille fine. Photo : Uniqlo France (photo produit officielle)"
+   },
+   "citation": "Trois niveaux : fin, épais, le plus épais.",
+   "quiz": [
+    {
+     "q": "Que mesure le « 2,25 fois plus chaud » de l'Ultra Chaud ?",
+     "options": [
+      "La chaleur ressentie par des clients",
+      "La température de la peau",
+      "Une isolation calculée d'après le CLO"
+     ],
+     "bonne": 2,
+     "ok": "Oui : un calcul d'isolation, donné par la marque.",
+     "ko": "Non. Uniqlo précise que c'est calculé d'après la valeur d'isolation (CLO), pas mesuré sur des porteurs."
+    }
+   ]
+  },
+  {
+   "titre": "Chaleur",
+   "accroche": "La viscose dégage un peu de chaleur quand elle absorbe de l'humidité, mais en laboratoire l'effet dure environ une à deux heures au plus.",
+   "chiffre": {
+    "v": "5,87 °C",
+    "t": "la hausse de température mesurée en laboratoire avec de la viscose (ISO 16533), contre environ 0 pour le polyester."
+   },
+   "paras": [
+    "L'explication officielle vient de Toray, le fabricant des fibres. Les fibres de rayonne (la viscose) adsorbent des molécules d'eau, et l'énergie de ce mouvement se transforme en chaleur. Le tricot garde aussi de l'air entre ses fibres fines d'acrylique.",
+    "Le phénomène est réel : c'est la chaleur d'adsorption. Une étude de 2023 (Fibers) mesure la hausse de température de plusieurs fibres qui passent à l'air humide : viscose 5,87 °C, laine 5,64 °C, coton 4,80 °C, polyester presque rien. Une autre étude de 2026 classe les tissus : laine, puis viscose, puis coton ; polyester négligeable.",
+    "Mais ces études ne testent pas le Heattech, et l'effet est passager : les auteurs estiment environ 80 à 100 minutes pour la laine et la viscose, 40 pour le coton, 10 pour le polyester. Après 60 minutes, la hausse mesurée est très petite.",
+    "Ce qui reste, une fois l'effet passé, c'est l'isolation : une maille fine qui emprisonne l'air contre la peau. La viscose absorbe 11 % de son poids d'humidité, contre 0,4 % pour le polyester (taux des douanes japonaises). Uniqlo avance cette absorption comme raison de la viscose dans le mélange."
+   ],
+   "note": "Heattech jamais testé dans ces études. Les durées sont une estimation des auteurs, en laboratoire, pas sur un corps en mouvement. Ce qui était marqué « non vérifié » dans la fiche n° 28 est maintenant sourcé : le mécanisme existe, son ampleur sur un Heattech reste inconnue.",
+   "tableau": {
+    "cols": [
+     "Fibre",
+     "Hausse mesurée (ISO 16533)"
+    ],
+    "rows": [
+     [
+      "Viscose",
+      "5,87 °C"
+     ],
+     [
+      "Laine",
+      "5,64 °C"
+     ],
+     [
+      "Coton",
+      "4,80 °C"
+     ],
+     [
+      "Polyester",
+      "presque rien"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Détail, si tu veux",
+     "texte": "Même mesure sur plaque chauffante, en joules par mètre carré : laine 12 050, viscose 10 447, coton 5 686, polyester 5 541. Les auteurs écrivent que les méthodes de test ne montrent pas encore clairement les différences pratiques entre fibres absorbantes. Étude : Abedin et DenHartog, Fibers 11(5), 47, 22 mai 2023."
+    }
+   ],
+   "citation": "L'effet existe, il est passager, et personne ne l'a mesuré sur un Heattech.",
+   "quiz": [
+    {
+     "q": "Comment s'appelle le phénomène qui dégage de la chaleur quand une fibre absorbe l'humidité ?",
+     "options": [
+      "La chaleur d'adsorption (ou de mouillage)",
+      "La conduction",
+      "La mercerisation"
+     ],
+     "bonne": 0,
+     "ok": "Oui : la chaleur d'adsorption, aussi appelée chaleur de mouillage.",
+     "ko": "Non. C'est la chaleur d'adsorption, aussi appelée chaleur de mouillage ; elle est passagère."
+    }
+   ]
+  },
+  {
+   "titre": "Limites",
+   "accroche": "Trois limites réelles : la sueur à l'effort, les odeurs du synthétique, les microfibres au lavage.",
+   "chiffre": {
+    "v": "40 °C",
+    "t": "la température maximale de lavage indiquée par Uniqlo, sans sèche-linge."
+   },
+   "paras": [
+    "À l'effort, la sueur mouille le tissu. Une étude de 2008 (Bröde et al.) montre qu'une couche mouillée éloignée de la peau fait perdre de la chaleur : l'isolation totale baisse de 16 % à la marche. Pour marcher dehors par temps froid, rien d'alarmant ; pour courir, la fiche d'Uniqlo dit pourtant l'Ultra Chaud utilisable en activité de plein air, ce qui reste à nuancer.",
+    "Les odeurs : une étude de 2014 (Callewaert et al.) sur 26 volontaires à vélo trouve que l'odeur du polyester est plus intense et moins agréable que celle du coton. Le Heattech contient du polyester et de l'acrylique : cet argument vaut pour lui, sans qu'il ait été testé.",
+    "Le lavage : 40 °C maximum, cycle délicat, pas de sèche-linge, et la fiche prévient que le vêtement « rejette des microfibres plastiques ». Une étude de 2016 (Napper et Thompson) compte jusqu'à 728 789 fibres acryliques libérées par lavage de 6 kg.",
+    "Enfin, certaines couleurs et certains tricots peuvent boulocher : l'acrylique peut faire des peluches, selon Wikipédia."
+   ],
+   "note": "La phrase d'Uniqlo sur le plein air figure sur la fiche française de l'Ultra Chaud ; le dossier du 13/11 signalait une contradiction avec une limite « pas pour le sport ». Les études citées ne testent pas le Heattech.",
+   "tableau": {
+    "cols": [
+     "Limite",
+     "Ce que disent les sources"
+    ],
+    "rows": [
+     [
+      "Sueur",
+      "Couche mouillée : -16 % d'isolation à la marche"
+     ],
+     [
+      "Odeurs",
+      "Polyester plus fort que le coton"
+     ],
+     [
+      "Lavage",
+      "40 °C, pas de sèche-linge, microfibres"
+     ]
+    ]
+   },
+   "citation": "Fait pour marcher au froid, pas pour transpirer dedans.",
+   "quiz": [
+    {
+     "q": "Que dit la fiche d'Uniqlo sur le séchage du Heattech ?",
+     "options": [
+      "Séchage à 90 °C",
+      "Ne convient pas au sèche-linge",
+      "Séchage en machine conseillé"
+     ],
+     "bonne": 1,
+     "ok": "Oui : lavage à 40 °C maximum, et il ne convient pas au séchage en machine.",
+     "ko": "Non. La fiche indique un lavage à 40 °C maximum et que le vêtement ne convient pas au séchage en machine."
+    }
+   ]
+  },
+  {
+   "titre": "Mérinos",
+   "accroche": "La laine mérinos absorbe bien plus d'humidité que le polyester, mais coûte de trois à sept fois plus cher qu'un Heattech.",
+   "chiffre": {
+    "v": "217 g",
+    "t": "le poids d'un Icebreaker 200 Oasis 100 % mérinos, taille M, sur le site de la marque."
+   },
+   "paras": [
+    "Le mérinos est une laine fine qui absorbe l'humidité mieux que le polyester : 15 % de son poids contre 0,4 % (douanes japonaises). En laboratoire, elle dégage aussi le plus de chaleur à l'absorption.",
+    "Côté prix : l'Icebreaker 200 Oasis a un prix conseillé d'environ 99,95 €, souvent soldé entre 56 et 75 € chez les revendeurs (relevé indirect). Chez Decathlon, le MT500 Forclaz à 86 % de mérinos s'affiche vers 35 € dans un résumé de recherche, 48 € en Irlande : non confirmé en France.",
+    "Les alternatives synthétiques : Decathlon Wedze BL 500, 15,99 €, 91 % polyester et 9 % élasthanne ; Damart Thermolactyl, 27,99 € vu chez La Redoute*, 83 % acrylique. Mont-bell, au Japon : 4 730 yens, soit environ 27 €.",
+    "Un test allemand d'Öko-Test (2015) a jugé 12 sous-vêtements fonctionnels sur 14 insuffisants en isolation : Uniqlo n'y figurait pas. Stiftung Warentest a testé des T-shirts mérinos en 2026, mais le détail est payant et non lu."
+   ],
+   "note": "Prix Icebreaker, Decathlon MT500, Damart : relevés indirects (résumés de moteur de recherche), fragiles. Decathlon bloque les robots : le prix français du MT500 n'a pas pu être lu. Le Wedze (15,99 €) date du 30/11.",
+   "tableau": {
+    "cols": [
+     "Option",
+     "Prix connu"
+    ],
+    "rows": [
+     [
+      "Uniqlo Heattech",
+      "14,90 €"
+     ],
+     [
+      "Decathlon Wedze BL 500",
+      "15,99 €"
+     ],
+     [
+      "Damart Thermolactyl*",
+      "27,99 €"
+     ],
+     [
+      "Decathlon MT500 mérinos*",
+      "environ 35 €"
+     ],
+     [
+      "Icebreaker 200 Oasis*",
+      "conseillé 99,95 €"
+     ]
+    ]
+   },
+   "photo": {
+    "src": "merino.jpg",
+    "cap": "Un troupeau de moutons mérinos dans une plaine de Nouvelle-Zélande. Photo : Bernard Spragg, domaine public"
+   },
+   "citation": "Le mérinos absorbe plus, mais coûte jusqu'à sept fois plus.",
+   "quiz": [
+    {
+     "q": "Combien de fois plus cher qu'un Heattech à 14,90 € est un Icebreaker à 99,95 € ?",
+     "options": [
+      "Environ 2 fois",
+      "Environ 20 fois",
+      "Environ 6 à 7 fois"
+     ],
+     "bonne": 2,
+     "ok": "Oui : 99,95 / 14,90 donne environ 6,7.",
+     "ko": "Non. 99,95 divisé par 14,90 donne environ 6,7 fois."
+    }
+   ]
+  },
+  {
+   "titre": "En main",
+   "accroche": "Cinq choses à lire et à montrer sur la pièce : l'étiquette, l'épaisseur, la face intérieure, la couture, la taille.",
+   "chiffre": {
+    "v": "5",
+    "t": "détails à montrer sur la pièce."
+   },
+   "paras": [
+    "Lis l'étiquette de composition : la part de viscose (21 à 28 % sur les fiches lues) et d'élasthanne (6 à 14 %) change le toucher. Un haut « Extra Chaud » homme et un « Extra Chaud » enfant ne sont pas le même tissu.",
+    "Compare l'épaisseur : mets le classique et l'Ultra Chaud côte à côte, à contre-jour. L'Ultra est plus épais et opaque, avec un poil plus long à l'intérieur, selon Uniqlo.",
+    "Passe la main sur la face intérieure : brossée sur les niveaux chauds, lisse sur le classique. Regarde ensuite les coutures et le col, qui se voient sous une chemise.",
+    "Vérifie la taille : le tricot est extensible et doit être près du corps pour garder l'air contre la peau. Pour mémoire, le même haut classique coûte 1 290 yens au Japon, soit environ 7,40 €."
+   ],
+   "note": "Aucun geste en rayon ne mesure la chaleur : ce sont des indices de construction, avis du rédacteur du cours.",
+   "liste": [
+    {
+     "titre": "Les cinq gestes",
+     "texte": "1 Lire la composition · 2 Comparer l'épaisseur · 3 Toucher l'intérieur · 4 Regarder col et coutures · 5 Essayer près du corps."
+    },
+    {
+     "titre": "Détail, si tu veux",
+     "texte": "Le Heattech se décline en gants (12,90 à 24,90 €), bonnets (12,90 à 19,90 €), écharpe (24,90 €) et chaussettes (7,90 €) au 30/11/2026."
+    }
+   ],
+   "photo": {
+    "src": "uniqlo-tokyo.jpg",
+    "cap": "Une petite boutique Uniqlo dans la gare de Tokyo, avec des prix en yens affichés. Photo : Nick-D, CC BY-SA 4.0"
+   },
+   "citation": "L'étiquette dit plus que le slogan.",
+   "quiz": [
+    {
+     "q": "Quel niveau a une face intérieure brossée à poil plus long ?",
+     "options": [
+      "L'Ultra Chaud",
+      "Le Heattech de base",
+      "Aucun"
+     ],
+     "bonne": 0,
+     "ok": "Oui : l'Ultra Chaud est plus épais, avec une doublure brossée à poil plus long.",
+     "ko": "Non. C'est l'Ultra Chaud, d'après les communiqués d'Uniqlo de 2019 et 2021."
+    }
+   ]
+  },
+  {
+   "titre": "Prix",
+   "accroche": "Uniqlo France : 14,90 €, 24,90 € et 29,90 € le 8 décembre ; au Japon, le même classique coûte environ moitié moins.",
+   "chiffre": {
+    "v": "x 2",
+    "t": "l'écart entre 14,90 € en France et 1 290 yens (7,38 €) au Japon pour le classique."
+   },
+   "paras": [
+    "Les trois prix France sont lus dans l'API de uniqlo.com/fr le 8 décembre 2026, TTC : classique 14,90 €, Extra Chaud cachemire mélangé 24,90 €, Ultra Chaud 29,90 €. Aucune promotion ce jour-là sur ces trois fiches.",
+    "Au Japon, le 30 novembre : classique 1 290 yens, Ultra 1 990 yens, cachemire mélangé 2 490 yens, chaussettes 590 yens. Au cours BCE du 27/11 (174,81 yens pour 1 €), cela fait 7,38 €, 11,38 € et 14,24 €.",
+    "La détaxe a changé le 1er novembre 2026 : prix TTC en magasin, remboursement à la douane au départ, seuil de 5 000 yens hors taxe par magasin et par jour. Cinq hauts classiques font environ 5 864 yens hors taxe.",
+    "Autres repères : Wedze 15,99 €, Damart 27,99 €*, Icebreaker 99,95 € conseillé*. Vinted : non relevé, à chercher à la main."
+   ],
+   "note": "Prix français lus le 08/12/2026 (API Uniqlo). Prix japonais du 30/11/2026. * relevé indirect. Taux de détaxe de 10 % : valeur courante, non relue sur le site officiel.",
+   "tableau": {
+    "cols": [
+     "Pièce",
+     "France 08/12 · Japon 30/11"
+    ],
+    "rows": [
+     [
+      "Heattech classique",
+      "14,90 € · 1 290 ¥ (7,38 €)"
+     ],
+     [
+      "Extra Chaud cachemire",
+      "24,90 € · 2 490 ¥ (14,24 €)"
+     ],
+     [
+      "Ultra Chaud",
+      "29,90 € · 1 990 ¥ (11,38 €)"
+     ],
+     [
+      "Chaussettes",
+      "7,90 € · 590 ¥ (3,38 €)"
+     ]
+    ]
+   },
+   "photo": {
+    "src": "cachemire-09-noir.jpg",
+    "cap": "Le haut Heattech en cachemire mélangé noir, porté. Photo : Uniqlo France (photo produit officielle)"
+   },
+   "citation": "Un prix n'est vrai que le jour où on l'a lu.",
+   "quiz": [
+    {
+     "q": "Environ combien fois moins cher est le classique au Japon (1 290 ¥) qu'en France (14,90 €) ?",
+     "options": [
+      "Pareil",
+      "Environ 2 fois",
+      "Environ 10 fois"
+     ],
+     "bonne": 1,
+     "ok": "Oui : 7,38 € contre 14,90 €, soit un facteur d'environ 2.",
+     "ko": "Non. 1 290 yens font 7,38 € au cours du 27/11 : environ la moitié de 14,90 €."
+    }
+   ]
+  }
+ ]
+}
